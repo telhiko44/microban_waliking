@@ -4,7 +4,7 @@
 
 ## 歩行の様子
 
-学習 120M ステップ
+学習 160M ステップ
 
 
 https://github.com/user-attachments/assets/37d800ee-cd73-44a8-a5da-51abb2453622
