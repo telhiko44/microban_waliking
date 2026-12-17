@@ -4,6 +4,14 @@
 
 ## 歩行の様子
 
+学習　40M ステップ
+
+
+https://github.com/user-attachments/assets/8cd1bed4-bc78-43c7-96b7-e8a023b46998
+
+
+
+
 学習 160M ステップ
 
 
